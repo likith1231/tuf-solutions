@@ -5,9 +5,9 @@ One problem solved per day.
 ## Progress
 | Metric | Value |
 |---|---|
-| Problems solved | 78 / 488 |
-| Completion | 16.0% |
-| Last updated | 2026-12-01 |
+| Problems solved | 79 / 488 |
+| Completion | 16.2% |
+| Last updated | 2026-12-03 |
 
 ## Topic-wise progress
 | Topic | Solved | Progress |
@@ -29,7 +29,7 @@ One problem solved per day.
 | Patterns | 22 / 22 | 100.0% |
 | Learn STL/Java-Collections or similar thing in your language | 2 / 2 | 100.0% |
 | Know Basic Maths | 7 / 7 | 100.0% |
-| Learn Basic Recursion | 4 / 9 | 44.4% |
+| Learn Basic Recursion | 5 / 9 | 55.6% |
 | Learn Basic Hashing | 0 / 3 | 0.0% |
 | Easy | 0 / 11 | 0.0% |
 | Medium | 0 / 11 | 0.0% |
@@ -81,13 +81,13 @@ One problem solved per day.
 ## Recent activity
 | Date | Problem | Topic |
 |---|---|---|
-| 2026-12-01 | [Print N to 1 using Recursion](./learn-basic-recursion/print-n-to-1-using-recursion-print-n-to-1-using-recursion/) | Learn Basic Recursion |
-| 2026-12-01 | [Print 1 to N using Recursion](./learn-basic-recursion/print-1-to-n-using-recursion-print-1-to-n-using-recursion/) | Learn Basic Recursion |
-| 2026-12-01 | [Print name N times using recursion](./learn-basic-recursion/print-name-n-times-using-recursion-print-name-n-times-using-recursion/) | Learn Basic Recursion |
-| 2026-12-01 | [Understand recursion by print something N times](./learn-basic-recursion/understand-recursion-by-print-something-n-times-understand-recursion-by-print-something-n-times/) | Learn Basic Recursion |
-| 2026-12-01 | [Check for Prime Number](./know-basic-maths/check-for-prime-number-check-for-prime-number/) | Know Basic Maths |
-| 2026-12-01 | [Print all Divisors](./know-basic-maths/print-all-divisors-print-all-divisors/) | Know Basic Maths |
-| 2026-12-01 | [Check if the Number is Armstrong](./know-basic-maths/check-if-the-number-is-armstrong-check-if-the-number-is-armstrong/) | Know Basic Maths |
-| 2026-12-01 | [GCD of Two Numbers](./know-basic-maths/gcd-of-two-numbers-gcd-of-two-numbers/) | Know Basic Maths |
-| 2026-12-01 | [Palindrome Number](./know-basic-maths/palindrome-number-palindrome-number/) | Know Basic Maths |
-| 2026-12-01 | [Reverse a number](./know-basic-maths/reverse-a-number-reverse-a-number/) | Know Basic Maths |
+| 2026-12-03 | [Sum of First N Numbers](./learn-basic-recursion/sum-of-first-n-numbers-sum-of-first-n-numbers/) | Learn Basic Recursion |
+| 2026-12-03 | [Print N to 1 using Recursion](./learn-basic-recursion/print-n-to-1-using-recursion-print-n-to-1-using-recursion/) | Learn Basic Recursion |
+| 2026-12-03 | [Print 1 to N using Recursion](./learn-basic-recursion/print-1-to-n-using-recursion-print-1-to-n-using-recursion/) | Learn Basic Recursion |
+| 2026-12-03 | [Print name N times using recursion](./learn-basic-recursion/print-name-n-times-using-recursion-print-name-n-times-using-recursion/) | Learn Basic Recursion |
+| 2026-12-03 | [Understand recursion by print something N times](./learn-basic-recursion/understand-recursion-by-print-something-n-times-understand-recursion-by-print-something-n-times/) | Learn Basic Recursion |
+| 2026-12-03 | [Check for Prime Number](./know-basic-maths/check-for-prime-number-check-for-prime-number/) | Know Basic Maths |
+| 2026-12-03 | [Print all Divisors](./know-basic-maths/print-all-divisors-print-all-divisors/) | Know Basic Maths |
+| 2026-12-03 | [Check if the Number is Armstrong](./know-basic-maths/check-if-the-number-is-armstrong-check-if-the-number-is-armstrong/) | Know Basic Maths |
+| 2026-12-03 | [GCD of Two Numbers](./know-basic-maths/gcd-of-two-numbers-gcd-of-two-numbers/) | Know Basic Maths |
+| 2026-12-03 | [Palindrome Number](./know-basic-maths/palindrome-number-palindrome-number/) | Know Basic Maths |
