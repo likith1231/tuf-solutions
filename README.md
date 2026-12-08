@@ -5,9 +5,9 @@ One problem solved per day.
 ## Progress
 | Metric | Value |
 |---|---|
-| Problems solved | 83 / 488 |
-| Completion | 17.0% |
-| Last updated | 2026-12-07 |
+| Problems solved | 84 / 488 |
+| Completion | 17.2% |
+| Last updated | 2026-12-08 |
 
 ## Topic-wise progress
 | Topic | Solved | Progress |
@@ -30,7 +30,7 @@ One problem solved per day.
 | Learn STL/Java-Collections or similar thing in your language | 2 / 2 | 100.0% |
 | Know Basic Maths | 7 / 7 | 100.0% |
 | Learn Basic Recursion | 9 / 9 | 100.0% |
-| Learn Basic Hashing | 0 / 3 | 0.0% |
+| Learn Basic Hashing | 1 / 3 | 33.3% |
 | Easy | 0 / 11 | 0.0% |
 | Medium | 0 / 11 | 0.0% |
 | Hard | 0 / 12 | 0.0% |
@@ -81,13 +81,13 @@ One problem solved per day.
 ## Recent activity
 | Date | Problem | Topic |
 |---|---|---|
-| 2026-12-07 | [Fibonacci Number](./learn-basic-recursion/fibonacci-number-fibonacci-number/) | Learn Basic Recursion |
-| 2026-12-07 | [Check if String is Palindrome or Not](./learn-basic-recursion/check-if-string-is-palindrome-or-not-check-if-string-is-palindrome-or-not/) | Learn Basic Recursion |
-| 2026-12-07 | [Reverse an array](./learn-basic-recursion/reverse-an-array-reverse-an-array/) | Learn Basic Recursion |
-| 2026-12-07 | [Factorial of a given number](./learn-basic-recursion/factorial-of-a-given-number-factorial-of-a-given-number/) | Learn Basic Recursion |
-| 2026-12-07 | [Sum of First N Numbers](./learn-basic-recursion/sum-of-first-n-numbers-sum-of-first-n-numbers/) | Learn Basic Recursion |
-| 2026-12-07 | [Print N to 1 using Recursion](./learn-basic-recursion/print-n-to-1-using-recursion-print-n-to-1-using-recursion/) | Learn Basic Recursion |
-| 2026-12-07 | [Print 1 to N using Recursion](./learn-basic-recursion/print-1-to-n-using-recursion-print-1-to-n-using-recursion/) | Learn Basic Recursion |
-| 2026-12-07 | [Print name N times using recursion](./learn-basic-recursion/print-name-n-times-using-recursion-print-name-n-times-using-recursion/) | Learn Basic Recursion |
-| 2026-12-07 | [Understand recursion by print something N times](./learn-basic-recursion/understand-recursion-by-print-something-n-times-understand-recursion-by-print-something-n-times/) | Learn Basic Recursion |
-| 2026-12-07 | [Check for Prime Number](./know-basic-maths/check-for-prime-number-check-for-prime-number/) | Know Basic Maths |
+| 2026-12-08 | [Basic Hashing](./learn-basic-hashing/basic-hashing-basic-hashing/) | Learn Basic Hashing |
+| 2026-12-08 | [Fibonacci Number](./learn-basic-recursion/fibonacci-number-fibonacci-number/) | Learn Basic Recursion |
+| 2026-12-08 | [Check if String is Palindrome or Not](./learn-basic-recursion/check-if-string-is-palindrome-or-not-check-if-string-is-palindrome-or-not/) | Learn Basic Recursion |
+| 2026-12-08 | [Reverse an array](./learn-basic-recursion/reverse-an-array-reverse-an-array/) | Learn Basic Recursion |
+| 2026-12-08 | [Factorial of a given number](./learn-basic-recursion/factorial-of-a-given-number-factorial-of-a-given-number/) | Learn Basic Recursion |
+| 2026-12-08 | [Sum of First N Numbers](./learn-basic-recursion/sum-of-first-n-numbers-sum-of-first-n-numbers/) | Learn Basic Recursion |
+| 2026-12-08 | [Print N to 1 using Recursion](./learn-basic-recursion/print-n-to-1-using-recursion-print-n-to-1-using-recursion/) | Learn Basic Recursion |
+| 2026-12-08 | [Print 1 to N using Recursion](./learn-basic-recursion/print-1-to-n-using-recursion-print-1-to-n-using-recursion/) | Learn Basic Recursion |
+| 2026-12-08 | [Print name N times using recursion](./learn-basic-recursion/print-name-n-times-using-recursion-print-name-n-times-using-recursion/) | Learn Basic Recursion |
+| 2026-12-08 | [Understand recursion by print something N times](./learn-basic-recursion/understand-recursion-by-print-something-n-times-understand-recursion-by-print-something-n-times/) | Learn Basic Recursion |
