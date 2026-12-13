@@ -5,9 +5,9 @@ One problem solved per day.
 ## Progress
 | Metric | Value |
 |---|---|
-| Problems solved | 88 / 488 |
-| Completion | 18.0% |
-| Last updated | 2026-12-12 |
+| Problems solved | 89 / 488 |
+| Completion | 18.2% |
+| Last updated | 2026-12-13 |
 
 ## Topic-wise progress
 | Topic | Solved | Progress |
@@ -31,7 +31,7 @@ One problem solved per day.
 | Know Basic Maths | 7 / 7 | 100.0% |
 | Learn Basic Recursion | 9 / 9 | 100.0% |
 | Learn Basic Hashing | 3 / 3 | 100.0% |
-| Easy | 2 / 11 | 18.2% |
+| Easy | 3 / 11 | 27.3% |
 | Medium | 0 / 11 | 0.0% |
 | Hard | 0 / 12 | 0.0% |
 | BS on 1D Arrays | 0 / 13 | 0.0% |
@@ -81,13 +81,13 @@ One problem solved per day.
 ## Recent activity
 | Date | Problem | Topic |
 |---|---|---|
-| 2026-12-12 | [Left Rotate Array by One](./easy/left-rotate-array-by-one-left-rotate-array-by-one/) | Easy |
-| 2026-12-12 | [Remove duplicates from Sorted array](./easy/remove-duplicates-from-sorted-array-remove-duplicates-from-sorted-array/) | Easy |
-| 2026-12-12 | [Highest Occurring Element in an Array](./learn-basic-hashing/highest-occurring-element-in-an-array-highest-occurring-element-in-an-array/) | Learn Basic Hashing |
-| 2026-12-12 | [Counting Frequencies of Array Elements](./learn-basic-hashing/counting-frequencies-of-array-elements-counting-frequencies-of-array-elements/) | Learn Basic Hashing |
-| 2026-12-12 | [Basic Hashing](./learn-basic-hashing/basic-hashing-basic-hashing/) | Learn Basic Hashing |
-| 2026-12-12 | [Fibonacci Number](./learn-basic-recursion/fibonacci-number-fibonacci-number/) | Learn Basic Recursion |
-| 2026-12-12 | [Check if String is Palindrome or Not](./learn-basic-recursion/check-if-string-is-palindrome-or-not-check-if-string-is-palindrome-or-not/) | Learn Basic Recursion |
-| 2026-12-12 | [Reverse an array](./learn-basic-recursion/reverse-an-array-reverse-an-array/) | Learn Basic Recursion |
-| 2026-12-12 | [Factorial of a given number](./learn-basic-recursion/factorial-of-a-given-number-factorial-of-a-given-number/) | Learn Basic Recursion |
-| 2026-12-12 | [Sum of First N Numbers](./learn-basic-recursion/sum-of-first-n-numbers-sum-of-first-n-numbers/) | Learn Basic Recursion |
+| 2026-12-13 | [Left Rotate Array by K Places](./easy/left-rotate-array-by-k-places-left-rotate-array-by-k-places/) | Easy |
+| 2026-12-13 | [Left Rotate Array by One](./easy/left-rotate-array-by-one-left-rotate-array-by-one/) | Easy |
+| 2026-12-13 | [Remove duplicates from Sorted array](./easy/remove-duplicates-from-sorted-array-remove-duplicates-from-sorted-array/) | Easy |
+| 2026-12-13 | [Highest Occurring Element in an Array](./learn-basic-hashing/highest-occurring-element-in-an-array-highest-occurring-element-in-an-array/) | Learn Basic Hashing |
+| 2026-12-13 | [Counting Frequencies of Array Elements](./learn-basic-hashing/counting-frequencies-of-array-elements-counting-frequencies-of-array-elements/) | Learn Basic Hashing |
+| 2026-12-13 | [Basic Hashing](./learn-basic-hashing/basic-hashing-basic-hashing/) | Learn Basic Hashing |
+| 2026-12-13 | [Fibonacci Number](./learn-basic-recursion/fibonacci-number-fibonacci-number/) | Learn Basic Recursion |
+| 2026-12-13 | [Check if String is Palindrome or Not](./learn-basic-recursion/check-if-string-is-palindrome-or-not-check-if-string-is-palindrome-or-not/) | Learn Basic Recursion |
+| 2026-12-13 | [Reverse an array](./learn-basic-recursion/reverse-an-array-reverse-an-array/) | Learn Basic Recursion |
+| 2026-12-13 | [Factorial of a given number](./learn-basic-recursion/factorial-of-a-given-number-factorial-of-a-given-number/) | Learn Basic Recursion |
